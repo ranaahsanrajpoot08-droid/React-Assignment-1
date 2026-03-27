@@ -1,38 +1,60 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Center everything vertically and horizontally */
+.app-container {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  height: 100vh;
+
+  /* Background Image */
+  background-image: url("https://img.freepik.com/premium-vector/luxury-white-pattern-ramadan-kareem-eid-mubarak-arabesque-islamic-background_660620-659.jpg?semt=ais_incoming&w=740&q=80");
+  background-size: cover;        /* full screen cover */
+  background-position: center;   /* center image */
+  background-repeat: no-repeat;
+
+  font-family: Arial, sans-serif;
+}
+
+/* Big, bold number */
+.count-display {
+  font-size: 5rem; /* massive number */
+  font-weight: bold;
+  margin-bottom: 50px;
+  color: #333;
+}
+.heading{
+  font-size: 3rem;
+}
+
+/* Buttons container */
+.button-container {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons style */
+.count-btn {
+  padding: 20px 40px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.count-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Green Count button */
+.green {
+  background-color: #4caf50;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Red Reset button */
+.red {
+  background-color: #f44336;
+  color: white;
 }
